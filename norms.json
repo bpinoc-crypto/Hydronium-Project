@@ -1,0 +1,92 @@
+{
+  "DS031_PERU": {
+    "name_es": "Agua Potable Perú (DS N.° 031-2010-SA)",
+    "name_en": "Peru Drinking Water (DS 031-2010-SA)",
+    "limits_mgL": {
+      "TDS": 1000.0,
+      "Cl": 250.0,
+      "SO4": 250.0,
+      "Na": 200.0,
+      "NO3": 50.0,
+      "B": 1.5,
+      "As": 0.01,
+      "Fe": 0.3,
+      "Mn": 0.4,
+      "Al": 0.2,
+      "pH_min": 6.5,
+      "pH_max": 8.5
+    }
+  },
+  "WHO_OMS": {
+    "name_es": "Agua Potable OMS (WHO Guidelines)",
+    "name_en": "WHO Drinking Water Guidelines",
+    "limits_mgL": {
+      "TDS": 600.0,
+      "Cl": 250.0,
+      "SO4": 250.0,
+      "Na": 200.0,
+      "NO3": 50.0,
+      "B": 2.4,
+      "As": 0.01,
+      "Fe": 0.3,
+      "Mn": 0.1,
+      "Al": 0.2,
+      "pH_min": 6.5,
+      "pH_max": 8.5
+    }
+  },
+  "ECA_CAT3_RIEGO": {
+    "name_es": "ECA Agua Cat. 3 - Riego de Vegetales (Perú)",
+    "name_en": "Peru ECA Cat. 3 - Agricultural Irrigation",
+    "limits_mgL": {
+      "TDS": 1500.0,
+      "Cl": 500.0,
+      "SO4": 1000.0,
+      "Na": 200.0,
+      "NO3": 100.0,
+      "B": 1.0,
+      "As": 0.1,
+      "Fe": 5.0,
+      "Mn": 0.2,
+      "Al": 5.0,
+      "pH_min": 6.5,
+      "pH_max": 8.5
+    }
+  },
+  "AGRO_EXPORT_SENSIBLE": {
+    "name_es": "Agroexportación Sensible (Palta, Arándano, Cítricos, Uva)",
+    "name_en": "Sensitive Agro-Export (Avocado, Blueberry, Citrus, Grape)",
+    "limits_mgL": {
+      "TDS": 500.0,
+      "Cl": 100.0,
+      "SO4": 200.0,
+      "Na": 70.0,
+      "NO3": 50.0,
+      "B": 0.5,
+      "As": 0.05,
+      "Fe": 0.2,
+      "Mn": 0.1,
+      "Al": 0.2,
+      "pH_min": 5.5,
+      "pH_max": 7.5
+    }
+  },
+  "INDUSTRIAL_PROCESO": {
+    "name_es": "Agua Industrial / Alimentación Caldera Baja Presión",
+    "name_en": "Industrial Process / Low-Pressure Boiler Feed",
+    "limits_mgL": {
+      "TDS": 100.0,
+      "Cl": 25.0,
+      "SO4": 25.0,
+      "Na": 30.0,
+      "NO3": 10.0,
+      "B": 1.0,
+      "As": 0.01,
+      "Fe": 0.05,
+      "Mn": 0.02,
+      "Al": 0.05,
+      "pH_min": 6.5,
+      "pH_max": 8.5
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "currencies": {
+    "USD": {
+      "symbol": "$",
+      "rate_from_usd": 1.0
+    },
+    "PEN": {
+      "symbol": "S/",
+      "rate_from_usd": 3.75
+    },
+    "MXN": {
+      "symbol": "MX$",
+      "rate_from_usd": 19.5
+    },
+    "CLP": {
+      "symbol": "CLP$",
+      "rate_from_usd": 950.0
+    },
+    "COP": {
+      "symbol": "COP$",
+      "rate_from_usd": 4200.0
+    },
+    "EUR": {
+      "symbol": "€",
+      "rate_from_usd": 0.92
+    }
+  },
+  "equipment_reference": {
+    "pressure_vessel_4040_1el_usd": 380.0,
+    "pressure_vessel_4040_2el_usd": 520.0,
+    "pressure_vessel_4040_3el_usd": 650.0,
+    "pressure_vessel_8040_3el_usd": 1650.0,
+    "pressure_vessel_8040_4el_usd": 1950.0,
+    "pressure_vessel_8040_6el_usd": 2450.0,
+    "hp_pump_ref_usd": 4800.0,
+    "hp_pump_ref_kw": 7.5,
+    "hp_pump_exponent": 0.7,
+    "feed_pump_ref_usd": 1650.0,
+    "feed_pump_ref_m3h": 10.0,
+    "feed_pump_exponent": 0.65,
+    "multimedia_filter_ref_usd": 3900.0,
+    "multimedia_filter_ref_m3h": 10.0,
+    "multimedia_filter_exponent": 0.55,
+    "cartridge_filter_ref_usd": 1200.0,
+    "cartridge_filter_ref_m3h": 10.0,
+    "cartridge_filter_exponent": 0.5,
+    "dosing_station_usd": 1350.0,
+    "cip_skid_ref_usd": 3200.0,
+    "cip_skid_ref_m3h": 10.0,
+    "cip_skid_exponent": 0.48,
+    "erd_turbocharger_ref_usd": 6500.0,
+    "erd_turbocharger_ref_m3h": 15.0,
+    "erd_turbocharger_exponent": 0.62,
+    "boron_2nd_pass_factor_of_ro": 0.48,
+    "fe_catalytic_filter_ref_usd": 4800.0,
+    "fe_catalytic_filter_ref_m3h": 10.0,
+    "fe_catalytic_filter_exponent": 0.58,
+    "remin_calcite_ref_usd": 2400.0,
+    "remin_calcite_ref_m3h": 10.0,
+    "remin_calcite_exponent": 0.52
+  },
+  "material_factors": {
+    "PVC_Sch80_SS304": {
+      "label_es": "PVC Sch80 (baja) + SS304 (alta)",
+      "label_en": "PVC Sch80 (low) + SS304 (high)",
+      "factor": 1.0
+    },
+    "PVC_Sch80_SS316L": {
+      "label_es": "PVC Sch80 (baja) + SS316L (alta)",
+      "label_en": "PVC Sch80 (low) + SS316L (high)",
+      "factor": 1.25
+    },
+    "SS316L_Full": {
+      "label_es": "Acero Inoxidable SS316L Completo",
+      "label_en": "Full Stainless Steel SS316L",
+      "factor": 1.5
+    },
+    "Duplex_2205": {
+      "label_es": "Acero Dúplex 2205 (Alta Salinidad)",
+      "label_en": "Duplex 2205 (High Salinity)",
+      "factor": 1.95
+    }
+  },
+  "aace_class4_factors": {
+    "freight_import_pct": 0.15,
+    "skid_piping_valves_pct": 0.28,
+    "electrical_plc_inst_pct": 0.18,
+    "civil_installation_pct": 0.12,
+    "engineering_commissioning_pct": 0.1,
+    "contingency_standard_pct": 0.2,
+    "contingency_conservative_pct": 0.25,
+    "commercial_margin_pct": 0.2
+  },
+  "opex_defaults": {
+    "electricity_usd_kwh": 0.12,
+    "antiscalant_usd_kg": 4.5,
+    "antiscalant_dose_mgL": 3.5,
+    "sbs_usd_kg": 1.8,
+    "naoh_usd_kg": 1.6,
+    "acid_hcl_usd_kg": 1.2,
+    "cip_chemical_usd_per_m3": 0.015,
+    "cartridge_usd_per_m3": 0.012,
+    "membrane_life_years": 3.5,
+    "maintenance_pct_capex_yr": 0.03,
+    "operating_hours_yr": 7200.0,
+    "capex_interest_rate": 0.08,
+    "capex_amort_years": 10
+  }
+}
